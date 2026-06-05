@@ -4,13 +4,13 @@
 #include <time.h>
 
 // ---------------- WIFI ----------------
-const char* ssid = "OPPO A31";
-const char* password = "eb661ac43eeb";
+const char* ssid = "your_wifi_ssid";
+const char* password = "your_wifi_password";
 
 // ---------------- FIREBASE ----------------
-#define API_KEY "AIzaSyAPC04p91A_TIhgoh0n_WXjHnb3MrkNqgQ"
+#define API_KEY "your_firebase_api_key"
 
-#define DATABASE_URL "https://energy-meter-d8287-default-rtdb.asia-southeast1.firebasedatabase.app"
+#define DATABASE_URL "your_firebase_database_url"
 
 FirebaseData fbdo;
 FirebaseAuth auth;
